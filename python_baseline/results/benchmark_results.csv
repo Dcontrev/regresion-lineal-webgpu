@@ -1,0 +1,13 @@
+backend,N,D_features,D_augmented,epochs,alpha,seed,sigma,dtype,warmup_ms,data_gen_ms,total_train_ms,ms_per_epoch,mse_epoch_1,mse_final,r2,max_abs_err_theta_true,max_abs_err_theta_lstsq,transfer_cpu_gpu_ms,transfer_note
+TensorFlow (CPU),1000,2,3,100,0.1,42,0.1,float32,49.287,77.681,103.727,1.0373,6.645956,0.010181,0.995854,0.00589,5e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),1000,10,11,100,0.1,42,0.1,float32,10.657,0.439,110.648,1.1065,14.219035,0.009915,0.99897,0.00403,0.00013,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),10000,2,3,100,0.1,42,0.1,float32,11.099,0.814,277.375,2.7738,6.461276,0.010254,0.995756,0.00097,5e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),10000,10,11,100,0.1,42,0.1,float32,13.29,2.295,257.298,2.573,13.800925,0.010109,0.998967,0.00221,5e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),10000,20,21,100,0.1,42,0.1,float32,13.941,4.367,385.441,3.8544,23.393082,0.009821,0.999492,0.00202,7e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),10000,100,101,100,0.1,42,0.1,float32,37.802,197.453,344.741,3.4474,102.573235,0.010093,0.999898,0.00241,0.00012,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),100000,10,11,100,0.1,42,0.1,float32,98.057,88.572,546.561,5.4656,13.732582,0.010021,0.998973,0.00082,6e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),100000,20,21,100,0.1,42,0.1,float32,16.429,172.701,714.486,7.1449,23.444901,0.009949,0.999491,0.00049,6e-05,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),100000,100,101,50,0.1,42,0.1,float32,19.473,516.178,595.998,11.92,101.763519,0.012898,0.999868,0.01016,0.0107,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),1000000,10,11,20,0.1,42,0.1,float32,20.599,566.62,375.025,18.7513,13.785816,0.215193,0.978017,0.24336,0.24338,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),1000000,20,21,20,0.1,42,0.1,float32,32.969,1000.136,477.29,23.8645,23.57638,0.360565,0.981585,0.24342,0.2434,0.0,N/A en CPU: no hay transferencia CPU<->GPU
+TensorFlow (CPU),1000000,100,101,20,0.1,42,0.1,float32,199.154,5603.921,1470.527,73.5263,102.068611,1.515599,0.984542,0.24189,0.24177,0.0,N/A en CPU: no hay transferencia CPU<->GPU

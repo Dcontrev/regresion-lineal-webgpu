@@ -1,0 +1,9 @@
+# Paso 2 — Proyecto Final M01 ML 2026-B
+# Baseline medido en esta VM: solo NumPy + matplotlib (ya instalados).
+# TensorFlow / PyTorch NO se instalaron aquí (ver benchmark.md); en la
+# máquina de David, descomentar la línea que corresponda.
+numpy==1.26.4
+matplotlib==3.6.3
+# tensorflow-cpu==2.16.1   # CPU, para correr train_tf.py en esta máquina
+# tensorflow==2.16.1       # GPU NVIDIA (CUDA), para correr train_tf.py
+# torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu  # PyTorch CPU

@@ -1,0 +1,7 @@
+# Baseline TensorFlow (CPU) — Proyecto Final M01 ML 2026-B, Paso 2
+# Python 3.12. TensorFlow CPU (sin CUDA): en máquinas con GPU NVIDIA,
+# instalar "tensorflow" (con CUDA) en lugar de "tensorflow-cpu".
+tensorflow-cpu>=2.16
+numpy>=1.26
+matplotlib>=3.6
+pandas>=2.0

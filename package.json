@@ -1,0 +1,18 @@
+{
+  "description": "Implementaci\u00f3n vectorizada de regresi\u00f3n lineal en WebGPU (WGSL) con descenso de gradiente \u2014 Proyecto Final M01 ML 2026-B, Paso 1",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "webgpu-linear-regression",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "verify": "python3 verification.py",
+    "baseline": "python3 baseline_python.py",
+    "benchmark": "python3 benchmark.py",
+    "benchmark:quick": "python3 benchmark.py --quick",
+    "plot": "python3 plot_results.py"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

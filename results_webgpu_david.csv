@@ -1,0 +1,6 @@
+N,D,alpha,epochs,seed,webgpu_ms_per_epoch,webgpu_mse,webgpu_r2,webgpu_warmup_ms,webgpu_transfer_ms,webgpu_total_train_ms,adapter,notes
+10000,10,0.1,100,42,4.99,0.010106,0.998962,470.3,550.1,499.3,intel / gen-9,Medido por David en Chrome, 2026-12-05. Capturas image.png e image-4957db34.png
+100000,10,0.1,100,42,9.20,0.009998,0.998972,470.3,23.2,920.3,intel / gen-9,Medido por David en Chrome, 2026-12-05. Captura image-23bace0c.png
+100000,100,0.1,100,42,27.99,0.009954,0.999898,470.3,115.5,2798.6,intel / gen-9,Medido por David en Chrome, 2026-12-05. Captura image-d72b6fa4.png
+1000000,10,0.1,50,42,26.53,0.010454,0.998931,470.3,166.6,1326.4,intel / gen-9,Medido por David en Chrome, 2026-12-05. Captura image-cce6a06d.png
+1000,10,0.1,100,42,5.49,0.010340,0.998974,470.3,5.7,548.7,intel / gen-9,Medido por David en Chrome, 2026-12-05. Captura image-5f10b481.png
